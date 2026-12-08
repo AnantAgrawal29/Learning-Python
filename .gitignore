@@ -1,8 +1,10 @@
-.vscode/
-.idea/
 .venv/
-venv/
-__pycache__/
-Deloitte Assignment/
+.vscode/
+.env
+llm learning/
+rag demo/
+claude-code-from-scratch/
 chatnew/
-__pycache__/
+.idea/
+voka/
+Deloitte Assignment/
