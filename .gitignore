@@ -1,10 +1,5 @@
 .venv/
 .vscode/
 .env
-llm learning/
-rag demo/
-claude-code-from-scratch/
-chatnew/
+projects/
 .idea/
-voka/
-Deloitte Assignment/
